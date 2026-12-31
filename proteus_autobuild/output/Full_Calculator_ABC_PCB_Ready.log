@@ -1,0 +1,10 @@
+# Writing all output to: F:\Downloads\eee4308-8bit-calculator-full\eee4308-8bit-calculator-v2\proteus_autobuild\output\Full_Calculator_ABC_PCB_Ready.log
+set pad_wire_necking on
+bus diagonal
+fanout 5
+route 50
+clean 2
+route 50 16
+clean 2
+filter 5
+recorner diagonal
