@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+proteus_autobuild/output/*.pdsprj
+proteus_autobuild/output/*.pdsprj.bak
